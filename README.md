@@ -16,8 +16,6 @@ A small Unix shell written in C for Linux. It runs built-in and external command
 ## Build and run
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
 make
 ./minishell
 ```
